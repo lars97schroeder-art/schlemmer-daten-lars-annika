@@ -1,6 +1,6 @@
 {
   "version": "5.5",
-  "updated": "2026-11-28T11:08:16.121Z",
+  "updated": "2026-11-29T19:33:51.813Z",
   "recipes": [
     {
       "id": "kaesespaetzle",
@@ -1130,6 +1130,29 @@
       "bereich": "kochen",
       "created": "2026-07-08T07:50:51.507Z",
       "updated": "2026-07-08T07:50:51.507Z"
+    },
+    {
+      "id": "currywurst",
+      "title": "Currywurst",
+      "category": [
+        "Ist das Kochen?",
+        "Streetfood"
+      ],
+      "time": "",
+      "servings": "",
+      "emoji": "",
+      "image": "data/images/currywurst-1795980829-0.jpg",
+      "images": [
+        "data/images/currywurst-1795980829-0.jpg"
+      ],
+      "ingredients": [],
+      "steps": [],
+      "notes": "",
+      "bereich": "kochen",
+      "created": "2026-11-29T19:33:51.812Z",
+      "updated": "2026-11-29T19:33:51.812Z",
+      "updatedBy": "Lars",
+      "createdBy": "Lars"
     },
     {
       "id": "breakfast-wrap",
