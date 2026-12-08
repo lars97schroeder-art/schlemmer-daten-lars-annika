@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:55:15.351Z",
+  "updated": "2026-12-08T12:55:50.205Z",
   "by": "Annika",
   "weeks": {
     "2026-W28": {
@@ -358,7 +358,9 @@
       "sa": [
         "raclette"
       ],
-      "so": [],
+      "so": [
+        "kuerbispasta-mit-unternehmensburrata"
+      ],
       "off": []
     }
   }
