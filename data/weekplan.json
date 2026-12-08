@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:54:46.418Z",
+  "updated": "2026-12-08T12:55:05.950Z",
   "by": "Annika",
   "weeks": {
     "2026-W28": {
@@ -351,7 +351,9 @@
       "mi": [
         "schinkennudeln"
       ],
-      "do": [],
+      "do": [
+        "caesar-salat"
+      ],
       "fr": [],
       "sa": [],
       "so": [],
