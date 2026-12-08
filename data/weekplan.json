@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:54:40.946Z",
+  "updated": "2026-12-08T12:54:46.418Z",
   "by": "Annika",
   "weeks": {
     "2026-W28": {
@@ -348,7 +348,9 @@
       "di": [
         "tuerkische-pasta"
       ],
-      "mi": [],
+      "mi": [
+        "schinkennudeln"
+      ],
       "do": [],
       "fr": [],
       "sa": [],
