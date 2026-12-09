@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:55:50.205Z",
+  "updated": "2026-12-09T15:53:17.371Z",
   "by": "Annika",
   "weeks": {
     "2026-W28": {
@@ -348,12 +348,8 @@
       "di": [
         "tuerkische-pasta"
       ],
-      "mi": [
-        "schinkennudeln"
-      ],
-      "do": [
-        "caesar-salat"
-      ],
+      "mi": [],
+      "do": [],
       "fr": [],
       "sa": [
         "raclette"
