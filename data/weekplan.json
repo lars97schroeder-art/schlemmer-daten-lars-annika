@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T15:53:33.061Z",
-  "by": "Annika",
+  "updated": "2026-12-10T15:05:30.410Z",
+  "by": "Lars",
   "weeks": {
     "2026-W28": {
       "mo": [
@@ -361,7 +361,9 @@
       "so": [
         "kuerbispasta-mit-unternehmensburrata"
       ],
-      "off": []
+      "off": [
+        "do"
+      ]
     }
   }
 }
