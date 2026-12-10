@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:05:30.410Z",
+  "updated": "2026-12-10T15:05:50.150Z",
   "by": "Lars",
   "weeks": {
     "2026-W28": {
@@ -354,7 +354,9 @@
       "do": [
         "TEXT:Spinat Lasagne"
       ],
-      "fr": [],
+      "fr": [
+        "TEXT:Lars Weihnachtsfeier"
+      ],
       "sa": [
         "raclette"
       ],
@@ -362,6 +364,7 @@
         "kuerbispasta-mit-unternehmensburrata"
       ],
       "off": [
+        "fr",
         "do"
       ]
     }
