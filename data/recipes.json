@@ -1,6 +1,6 @@
 {
   "version": "5.5",
-  "updated": "2026-11-29T19:33:51.813Z",
+  "updated": "2026-12-13T13:32:01.818Z",
   "recipes": [
     {
       "id": "kaesespaetzle",
@@ -1923,7 +1923,7 @@
     },
     {
       "id": "pasta-alla-zozzona",
-      "title": "Pasta alla Zozzona",
+      "title": "Pasta alla Zozzona (Salsiccia)",
       "category": [
         "Ofen & Pfanne",
         "Pasta & Gnocchi"
@@ -1966,7 +1966,8 @@
       "notes": "",
       "bereich": "kochen",
       "created": "2026-07-31T22:53:40.731Z",
-      "updated": "2026-11-24T21:00:30.207Z"
+      "updated": "2026-12-13T13:32:01.818Z",
+      "updatedBy": "Lars"
     },
     {
       "id": "chicken-wings",
