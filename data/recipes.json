@@ -1,6 +1,6 @@
 {
   "version": "5.5",
-  "updated": "2026-12-13T13:32:01.818Z",
+  "updated": "2026-12-16T12:06:52.908Z",
   "recipes": [
     {
       "id": "kaesespaetzle",
@@ -1931,8 +1931,10 @@
       "time": "",
       "servings": "",
       "emoji": "🍝",
-      "image": "",
-      "images": [],
+      "image": "data/images/pasta-alla-zozzona-1797422808-0.jpg",
+      "images": [
+        "data/images/pasta-alla-zozzona-1797422808-0.jpg"
+      ],
       "ingredients": [
         "300 g Salsiccia",
         "200 g Guanciale",
@@ -1966,7 +1968,7 @@
       "notes": "",
       "bereich": "kochen",
       "created": "2026-07-31T22:53:40.731Z",
-      "updated": "2026-12-13T13:32:01.818Z",
+      "updated": "2026-12-16T12:06:52.908Z",
       "updatedBy": "Lars"
     },
     {
