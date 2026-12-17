@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:57:41.014Z",
+  "updated": "2026-12-17T11:11:07.628Z",
   "by": "Lars",
   "weeks": {
     "2026-W28": {
@@ -372,6 +372,18 @@
         "pasta-alla-zozzona",
         "kuerbispasta-mit-unternehmensburrata"
       ],
+      "di": [],
+      "mi": [],
+      "do": [
+        "spaghetti-carbonara"
+      ],
+      "fr": [],
+      "sa": [],
+      "so": [],
+      "off": []
+    },
+    "2026-W52": {
+      "mo": [],
       "di": [],
       "mi": [],
       "do": [],
