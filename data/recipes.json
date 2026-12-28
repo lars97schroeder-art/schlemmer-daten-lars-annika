@@ -1,6 +1,6 @@
 {
   "version": "5.5",
-  "updated": "2026-12-16T12:06:52.908Z",
+  "updated": "2026-12-28T11:39:06.357Z",
   "recipes": [
     {
       "id": "kaesespaetzle",
@@ -2112,14 +2112,16 @@
       "emoji": "",
       "image": "data/images/raclette-1795553412-0.jpg",
       "images": [
-        "data/images/raclette-1795553412-0.jpg"
+        "data/images/raclette-1795553412-0.jpg",
+        "data/images/raclette-1798457944-0.jpg"
       ],
       "ingredients": [],
       "steps": [],
       "notes": "",
       "bereich": "kochen",
       "created": "2026-11-24T20:50:13.606Z",
-      "updated": "2026-11-24T20:50:13.606Z"
+      "updated": "2026-12-28T11:39:06.357Z",
+      "updatedBy": "Lars"
     },
     {
       "id": "ravioli",
