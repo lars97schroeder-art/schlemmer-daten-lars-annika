@@ -1,6 +1,6 @@
 {
   "version": "5.5",
-  "updated": "2026-12-28T11:39:06.357Z",
+  "updated": "2026-12-28T11:41:18.709Z",
   "recipes": [
     {
       "id": "kaesespaetzle",
@@ -456,6 +456,30 @@
       "created": "2026-07-08T07:04:48.327Z",
       "updated": "2026-11-25T21:43:02.583Z",
       "updatedBy": "Lars"
+    },
+    {
+      "id": "udon-stir-fry",
+      "title": "Udon Stir Fry",
+      "category": [
+        "Asia"
+      ],
+      "time": "",
+      "servings": "",
+      "emoji": "",
+      "image": "",
+      "images": [],
+      "ingredients": [
+        "Udon Nudeln",
+        "Asia Gemüse nach Wahl",
+        "Rindfleischstreifen"
+      ],
+      "steps": [],
+      "notes": "",
+      "bereich": "kochen",
+      "created": "2026-12-28T11:41:18.708Z",
+      "updated": "2026-12-28T11:41:18.708Z",
+      "updatedBy": "Lars",
+      "createdBy": "Lars"
     },
     {
       "id": "pizzaaaaa",
