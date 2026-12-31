@@ -1,6 +1,6 @@
 {
   "version": "5.5",
-  "updated": "2026-12-28T11:41:18.709Z",
+  "updated": "2026-12-31T17:25:02.581Z",
   "recipes": [
     {
       "id": "kaesespaetzle",
@@ -480,6 +480,55 @@
       "updated": "2026-12-28T11:41:18.708Z",
       "updatedBy": "Lars",
       "createdBy": "Lars"
+    },
+    {
+      "id": "mongolian-beef-noodles",
+      "title": "Mongolian Beef Noodles",
+      "category": [
+        "Asia"
+      ],
+      "time": "30 min",
+      "servings": "",
+      "emoji": "",
+      "image": "",
+      "images": [],
+      "ingredients": [
+        "2 Sirloin steaks",
+        "1/4 tsp Baking soda",
+        "1 cup Cold Water",
+        "1 tbsp Soy sauce",
+        "1/2 tsp White pepper",
+        "1/2 tsp Salt",
+        "1 tbsp Cornstarch",
+        "1 tbsp Avocado oil",
+        "1 tbsp Garlic",
+        "1 tsp Ginger",
+        "1 White onion",
+        "1 bunch Green onion",
+        "1/3 cup Soy sauce",
+        "1/2 cup Chicken broth",
+        "4 tbsp Brown sugar",
+        "2 tbsp Oyster sauce",
+        "1/4 tsp White pepper",
+        "1 tsp Browning & seasoning sauce",
+        "1 tbsp Sesame oil",
+        "800 g Udon Noodles",
+        "Sesame seeds"
+      ],
+      "steps": [
+        "Slice striploin steaks into thin, long strips and transfer to a wide bowl. To tenderize the beef and ensure it doesn’t dry out while stir-frying, sprinkle in baking soda and pour in cold water, then massage gently. Let sit for 10–15 minutes, then drain and rinse the beef with cold water. Season the beef with soy sauce, white pepper, salt, cornstarch, and avocado oil.",
+        "Prepare the stir-fry ingredients by slicing the white onion and green onion (separating the dark green tops from the light green and white bottoms), and mincing the garlic and ginger. Make the sauce by combining soy sauce, chicken broth, brown sugar, oyster sauce, and white pepper.",
+        "Bring a large pot of water to a boil and cook the udon noodles according to the package instructions. Make sure not to overcook them, and drain immediately once cooked.",
+        "Place a large wok or pan over medium-high to high heat and allow it to heat up for 3–5 minutes. Pour in 2–3 tablespoons of neutral oil and stir-fry the beef for 3–5 minutes, until it develops a slight char and is cooked through. Transfer the beef to a plate.",
+        "Add another 1–2 tablespoons of oil if needed, and stir-fry the white onion, the light green/white parts of the green onion, along with the garlic and ginger. Sprinkle with salt and cook for 2–3 minutes, then set aside with the beef.",
+        "Add another 1–2 tablespoons of oil to the pan and return it to medium-high heat. Carefully add the drained udon noodles to the pan and leave them undisturbed for 1–2 minutes, until the noodles develop a slight char on the bottom. Then add the stir-fried beef, vegetables, and sauce over the noodles and mix well so the sauce coats everything evenly. Finish with browning seasoning sauce, sesame oil, and the dark green parts of the green onion. Stir-fry together for another 1–2 minutes and garnish with sesame seeds."
+      ],
+      "notes": "",
+      "bereich": "kochen",
+      "created": "2026-12-31T17:25:02.580Z",
+      "updated": "2026-12-31T17:25:02.580Z",
+      "updatedBy": "Annika",
+      "createdBy": "Annika"
     },
     {
       "id": "pizzaaaaa",
