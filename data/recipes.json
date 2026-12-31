@@ -1,6 +1,6 @@
 {
   "version": "5.5",
-  "updated": "2026-12-31T17:26:48.921Z",
+  "updated": "2026-12-31T17:28:12.577Z",
   "recipes": [
     {
       "id": "kaesespaetzle",
@@ -493,7 +493,7 @@
       "image": "",
       "images": [],
       "ingredients": [
-        "*Snoodels",
+        "*Fleisch",
         "2 Sirloin steaks",
         "1/4 tsp Baking soda",
         "1 cup Cold Water",
@@ -502,6 +502,7 @@
         "1/2 tsp Salt",
         "1 tbsp Cornstarch",
         "1 tbsp Avocado oil",
+        "*Aromatics",
         "1 tbsp Garlic",
         "1 tsp Ginger",
         "1 White onion",
@@ -528,7 +529,7 @@
       "notes": "",
       "bereich": "kochen",
       "created": "2026-12-31T17:25:02.580Z",
-      "updated": "2026-12-31T17:26:48.921Z",
+      "updated": "2026-12-31T17:28:12.576Z",
       "updatedBy": "Annika",
       "createdBy": "Annika"
     },
