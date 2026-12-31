@@ -1,6 +1,6 @@
 {
   "version": "5.5",
-  "updated": "2026-12-31T17:25:16.248Z",
+  "updated": "2026-12-31T17:25:26.009Z",
   "recipes": [
     {
       "id": "kaesespaetzle",
@@ -2250,24 +2250,6 @@
       "updated": "2026-11-25T22:04:45.571Z",
       "updatedBy": "Lars",
       "createdBy": "Lars"
-    },
-    {
-      "id": "rjdjd",
-      "title": "Rjdjd",
-      "category": [],
-      "time": "",
-      "servings": "",
-      "emoji": "",
-      "image": "",
-      "images": [],
-      "ingredients": [],
-      "steps": [],
-      "notes": "",
-      "bereich": "kochen",
-      "created": "2026-12-31T17:25:16.247Z",
-      "updated": "2026-12-31T17:25:16.247Z",
-      "updatedBy": "Annika",
-      "createdBy": "Annika"
     }
   ]
 }
